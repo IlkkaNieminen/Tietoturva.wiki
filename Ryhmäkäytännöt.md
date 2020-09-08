@@ -21,3 +21,7 @@ $Tiedosto = Read-Host -Prompt " Anna tiedoston polku ja nimi"
 # Luodaan kaikki GPO:t sisältävä HTML-raportti ja tallennetaan se
 Get-GPOReport -All -ReportType Html -Path $Tiedosto
 ```
+
+## Ryhmäkäytäntöraportti
+
+Viimeisin [https://github.com/IlkkaNieminen/Tietoturva/blob/master/GPOraportti.html](Raportti) löytyy code-sivulta
