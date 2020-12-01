@@ -49,5 +49,5 @@ OPNsense on FreeBSD-käyttöjärjestelmän päälle rakennettu palomuuri. Se voi
 
 OPNsense-palomuurin verkko-asetukset ilmenevät seuraavasta kaaviosta:
 
-Docs/Pics/OPNsenseVerkot.png
+
 
