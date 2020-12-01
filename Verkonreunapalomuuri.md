@@ -35,7 +35,7 @@ Koneeseen asennettiin firewall-config GUI komennolla `yum install firewall-confi
 	rule family="ipv4" source address="10.0.0.0/8" drop
 ```
 
-```rich rules```-säännössä kielletään public-verkosta liikenne intranet-osoitteista. Lisäksi olisi hyvä kietää liikenne muistakin erikoiskäyttöön varatuista IP-osoitteista eli ns. bogon-verkoista.
+```rich rules```-säännössä kielletään ```public```-verkosta liikenne intranet-osoitteista. Lisäksi olisi hyvä kietää liikenne muistakin erikoiskäyttöön varatuista IP-osoitteista eli ns. bogon-verkoista.
 
 ### Reitityksen toteutus
 
