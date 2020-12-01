@@ -46,3 +46,6 @@ Reititys totetutetaan luomalla sallivat säännöt verkkokorttien välille. Esim
 ### OPNsense-palomuuri
 
 OPNsense on FreeBSD-käyttöjärjestelmän päälle rakennettu palomuuri. Se voidaan asentaa useammalle laitealustalle tai käyttää sitä pilvipalveluiden suojaamiseen. Ratkaisu toimii myös virtualisoituna.
+
+https://github.com/IlkkaNieminen/Tietoturva/blob/master/Docs/Pics/OPNsenseVerkot.png
+
